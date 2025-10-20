@@ -69,7 +69,8 @@
   justify-content: stretch;
 }
 
-#happyverse-widget-embed {
+#happyverse-widget-embed-amrit,
+#happyverse-widget-embed-alejandra {
   margin: 0 !important;
   width: 100% !important;
   max-width: 100% !important;
