@@ -13,7 +13,7 @@ function App() {
 
       const amritIframe = document.createElement("iframe");
       amritIframe.src = amritUrl;
-      amritIframe.allow = "microphone; camera; fullscreen; autoplay";
+      amritIframe.allow = "microphone; camera; fullscreen; autoplay; display-capture";
       amritIframe.style.cssText = "width: 100%; height: 100%; border: none; margin: 0; padding: 0; display: block; object-fit: cover;";
       amritIframe.title = "Happyverse AI Confidant";
       amritIframe.allowFullscreen = true;
@@ -43,7 +43,7 @@ function App() {
 
       const alejandraIframe = document.createElement("iframe");
       alejandraIframe.src = alejandraUrl;
-      alejandraIframe.allow = "microphone; camera; fullscreen; autoplay";
+      alejandraIframe.allow = "microphone; camera; fullscreen; autoplay; display-capture";
       alejandraIframe.style.cssText = "width: 100%; height: 100%; border: none; margin: 0; padding: 0; display: block; object-fit: cover;";
       alejandraIframe.title = "Happyverse AI Confidant";
       alejandraIframe.allowFullscreen = true;
